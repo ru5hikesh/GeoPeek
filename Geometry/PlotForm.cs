@@ -42,10 +42,11 @@ namespace Geometry
                         color, markerSize: 4);
             }
 
-            plt.AxisScaleLock(true);   // equal aspect
+            plt.AxisScaleLock(true); 
             plt.Grid(true);
             plt.AxisAuto();
             fp.Refresh();
         }
+
     }
 }

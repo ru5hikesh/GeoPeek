@@ -31,11 +31,6 @@ namespace Geometry
         /// </summary>
         public static readonly Guid CommandSet = new Guid("dd44f812-b77b-439b-a148-d5a7c4e8148b");
 
-        const string PythonExe = @"C:\tools\plotenv\Scripts\python.exe";
-        const string ScriptPath = @"C:\tools\plot.py";
-        const string Mode = "lines"; // change to "points" for dots
-
-
         /// <summary>
         /// VS Package that provides this command, not null.
         /// </summary>
@@ -63,17 +58,6 @@ namespace Geometry
         {
             get;
             private set;
-        }
-
-        /// <summary>
-        /// Gets the service provider from the owner package.
-        /// </summary>
-        private Microsoft.VisualStudio.Shell.IAsyncServiceProvider ServiceProvider
-        {
-            get
-            {
-                return this.package;
-            }
         }
 
         /// <summary>
@@ -120,7 +104,7 @@ namespace Geometry
             }
             if (rows.Count == 0) return;
 
-            new PlotForm(mode, rows).Show();   // non-modal; UI thread is fine
+            new PlotForm(mode, rows).Show();
         }
     }
 }

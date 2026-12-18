@@ -8,25 +8,21 @@ Copy coordinate triples `(x, y, z)` from the debugger or a watch window, then pl
 ## Requirements
 
 - Visual Studio 2019/2022 with the **Visual Studio extension development** workload
-- Python 3.8+
 - .NET Framework 4.7.2
 
-## Setup
+No other dependencies or setup needed.
 
-1. Create the folder `C:\tools`.
-2. Copy `plot.py` from this repo to `C:\tools\plot.py`.
-3. Create the Python environment:
+## Install
 
-   ```bat
-   cd C:\tools
-   python -m venv plotenv
-   plotenv\Scripts\pip install matplotlib
-   ```
+**From a release:** download the `.vsix` from [Releases](../../releases) and double-click it.
 
-4. Open `Geometry.sln` in Visual Studio and build (F5 launches the experimental instance).
-   To install permanently, double-click the generated `.vsix` in `bin\Debug` or `bin\Release`.
+**From source:**
 
-> Different paths? Edit `PythonExe` and `ScriptPath` at the top of `PlotPointsCommand.cs` and rebuild.
+1. Clone the repo and open `Geometry.sln` in Visual Studio.
+2. Build in `Release`.
+3. Double-click the generated `.vsix` in `bin\Release` to install.
+
+To debug, press F5 to launch the experimental instance.
 
 ## Usage
 
@@ -45,10 +41,9 @@ Line input (each line holds start/end pairs):
 
 1. Copy the text.
 2. Tools → **Plot Points** or **Plot Lines**.
-3. A matplotlib window opens.
+3. A plot window opens.
 
 ## Troubleshooting
 
 - **Menu items missing:** run `devenv.exe /rootsuffix Exp /updateconfiguration`, or reset the experimental instance.
-- **Nothing happens:** check that the clipboard contains `(x, y, z)` triples and that the paths in `PlotPointsCommand.cs` exist.
-- **No plot window:** run `C:\tools\plotenv\Scripts\python.exe C:\tools\plot.py <any json>` manually to see the error.
+- **Nothing happens:** check that the clipboard contains `(x, y, z)` triples.
