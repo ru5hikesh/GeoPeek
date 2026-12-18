@@ -1,9 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <PackageManifest Version="2.0.0" xmlns="http://schemas.microsoft.com/developer/vsx-schema/2011" xmlns:d="http://schemas.microsoft.com/developer/vsx-schema-design/2011">
   <Metadata>
-    <Identity Id="Geometry.d2e350ff-3d8b-4abd-a8ea-0540aeea5758" Version="1.0.3" Language="en-US" Publisher="Geometry" />
-    <DisplayName>Geometry</DisplayName>
-    <Description>Empty VSIX Project.</Description>
+    <Identity Id="GeoPeek.d2e350ff-3d8b-4abd-a8ea-0540aeea5758" Version="1.0.0" Language="en-US" Publisher="Rushikesh Kolge" />
+    <DisplayName>GeoPeek</DisplayName>
+    <Description>Visual Studio extension to plot (x, y, z) points and line segments from the clipboard in a 2D window. Handy for debugging geometry.
+Supported for VS Studio: 2026 and 2022 pro</Description>
+    <Icon>Assets\GeoPeek.png</Icon>
   </Metadata>
   <Installation>
     <InstallationTarget Id="Microsoft.VisualStudio.Community" Version="[18.0,)">
