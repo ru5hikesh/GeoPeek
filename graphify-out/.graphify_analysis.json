@@ -1,0 +1,144 @@
+{
+  "communities": {
+    "0": [
+      "geometry_plotpointscommand",
+      "microsoft_visualstudio_shell_interop",
+      "system_collections_generic",
+      "system_componentmodel_design",
+      "system_diagnostics",
+      "system_globalization",
+      "system_io",
+      "system_linq",
+      "system_text_regularexpressions",
+      "system_threading_tasks_task",
+      "system_windows_forms"
+    ],
+    "1": [
+      "asyncpackage",
+      "cancellationtoken",
+      "geometry_geometrypackage_geometry_geometrypackage",
+      "geometry_geometrypackage_geometry_geometrypackage_initializeasync",
+      "geometry_plotpointscommand_geometry_plotpointscommand_initializeasync",
+      "geometry_plotpointscommand_geometry_plotpointscommand_plotpointscommand",
+      "iprogress",
+      "serviceprogressdata",
+      "task"
+    ],
+    "2": [
+      "eventargs",
+      "geometry_plotpointscommand_geometry_plotpointscommand",
+      "geometry_plotpointscommand_geometry_plotpointscommand_execute",
+      "geometry_plotpointscommand_geometry_plotpointscommand_instance",
+      "geometry_plotpointscommand_geometry_plotpointscommand_serviceprovider",
+      "guid",
+      "iasyncserviceprovider",
+      "match"
+    ],
+    "3": [
+      "csharp_namespace:9d1226717c2fc305",
+      "geometry_geometrypackage",
+      "microsoft_visualstudio_shell",
+      "system",
+      "system_runtime_interopservices",
+      "system_threading",
+      "system_threading_tasks"
+    ],
+    "4": [
+      "framework_net472",
+      "geometry",
+      "geometry_geometry",
+      "nuget_microsoft_visualstudio_sdk",
+      "nuget_microsoft_vssdk_buildtools",
+      "sdk_microsoft_net_sdk"
+    ]
+  },
+  "cohesion": {
+    "0": 0.18181818181818182,
+    "1": 0.2777777777777778,
+    "2": 0.25,
+    "3": 0.2857142857142857,
+    "4": 0.3333333333333333
+  },
+  "gods": [
+    {
+      "id": "geometry_plotpointscommand_geometry_plotpointscommand",
+      "label": "PlotPointsCommand",
+      "degree": 9
+    },
+    {
+      "id": "geometry_geometry",
+      "label": "Geometry",
+      "degree": 5
+    },
+    {
+      "id": "geometry_geometrypackage_geometry_geometrypackage",
+      "label": "GeometryPackage",
+      "degree": 3
+    },
+    {
+      "id": "csharp_namespace:9d1226717c2fc305",
+      "label": "Geometry",
+      "degree": 2
+    },
+    {
+      "id": "geometry_plotpointscommand_geometry_plotpointscommand_instance",
+      "label": "Instance",
+      "degree": 1
+    },
+    {
+      "id": "geometry_plotpointscommand_geometry_plotpointscommand_serviceprovider",
+      "label": "ServiceProvider",
+      "degree": 1
+    },
+    {
+      "id": "nuget_microsoft_visualstudio_sdk",
+      "label": "Microsoft.VisualStudio.SDK (18.11.1036)",
+      "degree": 1
+    },
+    {
+      "id": "nuget_microsoft_vssdk_buildtools",
+      "label": "Microsoft.VSSDK.BuildTools (18.11.1034)",
+      "degree": 1
+    },
+    {
+      "id": "framework_net472",
+      "label": "net472",
+      "degree": 1
+    },
+    {
+      "id": "sdk_microsoft_net_sdk",
+      "label": "Microsoft.NET.Sdk",
+      "degree": 1
+    }
+  ],
+  "surprises": [
+    {
+      "source": "PlotPointsCommand",
+      "target": "AsyncPackage",
+      "source_files": [
+        "Geometry/PlotPointsCommand.cs",
+        ""
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "note": "Bridges community 2 → community 1"
+    }
+  ],
+  "questions": [
+    {
+      "type": "bridge_node",
+      "question": "Why does `PlotPointsCommand` connect `PlotPointsCommand` to `PlotPointsCommand.cs`, `GeometryPackage.InitializeAsync`?",
+      "why": "High betweenness centrality (0.403) - this node is a cross-community bridge."
+    },
+    {
+      "type": "isolated_nodes",
+      "question": "What connects `Instance`, `ServiceProvider`, `Microsoft.VisualStudio.SDK (18.11.1036)` to the rest of the system?",
+      "why": "6 weakly-connected nodes found - possible missing edges."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `GeometryPackage` connect `GeometryPackage.InitializeAsync` to `GeometryPackage.cs`?",
+      "why": "High betweenness centrality (0.057) - this node is a cross-community bridge."
+    }
+  ]
+}

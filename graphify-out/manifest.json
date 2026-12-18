@@ -1,0 +1,40 @@
+{
+  ".vs/Geometry.slnx/v18/DocumentLayout.backup.json": {
+    "mtime": 1796981414.447189,
+    "seen": 1797244884.0918124,
+    "ast_hash": "3de370f2928b0c803329e88f6d8836e0",
+    "semantic_hash": "3de370f2928b0c803329e88f6d8836e0",
+    "ast_empty": true
+  },
+  ".vs/Geometry.slnx/v18/DocumentLayout.json": {
+    "mtime": 1796982779.7456157,
+    "seen": 1797244884.0918183,
+    "ast_hash": "0e7575260f9809ef57627fdf7ac1f883",
+    "semantic_hash": "0e7575260f9809ef57627fdf7ac1f883",
+    "ast_empty": true
+  },
+  "Geometry.slnx": {
+    "mtime": 1796979144.5688329,
+    "seen": 1797244884.091821,
+    "ast_hash": "ca2f2838d92396354efc120ba0ddcdd6",
+    "semantic_hash": "ca2f2838d92396354efc120ba0ddcdd6"
+  },
+  "Geometry/Geometry.csproj": {
+    "mtime": 1796979587.182912,
+    "seen": 1797244884.0920246,
+    "ast_hash": "40bba1bcdcf40137465d0ca5fb131c4d",
+    "semantic_hash": "40bba1bcdcf40137465d0ca5fb131c4d"
+  },
+  "Geometry/GeometryPackage.cs": {
+    "mtime": 1796979587.3336134,
+    "seen": 1797244884.092205,
+    "ast_hash": "0195bf5473589b3431b4e32b6cfa651d",
+    "semantic_hash": "0195bf5473589b3431b4e32b6cfa651d"
+  },
+  "Geometry/PlotPointsCommand.cs": {
+    "mtime": 1796982779.6960104,
+    "seen": 1797244884.0923746,
+    "ast_hash": "7b9e28b1b340b37f765729a09dccedad",
+    "semantic_hash": "7b9e28b1b340b37f765729a09dccedad"
+  }
+}
